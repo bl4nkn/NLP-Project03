@@ -1,0 +1,15 @@
+{
+  "method": "truncated_baseline",
+  "model": "qwen2.5:7b",
+  "num_ctx": 2048,
+  "temperature": 0.2,
+  "seed": 42,
+  "full_doc_tokens": 9027,
+  "used_input_tokens": 1248,
+  "coverage_pct": 13.83,
+  "summary": "EXECUTIVE SUMMARY:\n\nThe Child Care and Development Block Grant (CCDBG) Act, as amended, governs state child-care programs for low-income working families. Reauthorized in 2014, the act focuses on improving the quality of child-care services and the development of participating children. In 2016, the Office of Child Care (OCC) published new rules (CCDF regulations) to provide clarity on implementing the law and administering the program effectively. These regulations align with Head Start regulations, including background checks, annual monitoring, and prelicensure inspections for providers. OCC requires states to develop and submit State Plans to OCC for approval, detailing the purposes of CCDF funding and designating lead agencies responsible for administration. States must report CCDF expenditures and data on children served. The current reporting structure includes eight sections, with the 2019-2021 Plan Preprint incorporating new CCDF regulatory requirements, such as internal controls for integrity and accountability. OCC and states share responsibility for overseeing and protecting the integrity of the CCDF program. The CCDF is a high-priority program under the Improper Payments Elimination and Recovery Improvement Act of 2012, requiring states to estimate and report improper payment errors. OCC oversees this process, approving preliminary documents, conducting Joint Case Reviews, and reviewing final reports. In fiscal year 2019, OCC launched a Monitoring System to ensure compliance, identify technical assistance needs, and promote continuous quality improvement. Monitoring focuses on 11 topic areas, including program integrity and accountability, disaster preparedness, consumer education, and health and safety requirements. OCC plans to monitor one-third of states annually over the 3-year State Plan period.",
+  "summary_tokens": 349,
+  "total_elapsed_sec": 34.52,
+  "prompt_eval_count": 1323,
+  "eval_count": 350
+}

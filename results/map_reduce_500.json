@@ -1,0 +1,320 @@
+{
+  "method": "map_reduce_paragraph_500",
+  "model": "qwen2.5:7b",
+  "num_ctx": 2048,
+  "temperature": 0.2,
+  "seed": 42,
+  "chunker": "paragraph",
+  "max_chunk_tokens": 500,
+  "overlap_tokens": 0,
+  "full_doc_tokens": 9027,
+  "num_chunks": 19,
+  "chunks_meta": [
+    {
+      "index": 1,
+      "token_count": 482,
+      "position_ratio": 0.025
+    },
+    {
+      "index": 2,
+      "token_count": 457,
+      "position_ratio": 0.074
+    },
+    {
+      "index": 3,
+      "token_count": 493,
+      "position_ratio": 0.124
+    },
+    {
+      "index": 4,
+      "token_count": 467,
+      "position_ratio": 0.174
+    },
+    {
+      "index": 5,
+      "token_count": 472,
+      "position_ratio": 0.225
+    },
+    {
+      "index": 6,
+      "token_count": 465,
+      "position_ratio": 0.276
+    },
+    {
+      "index": 7,
+      "token_count": 496,
+      "position_ratio": 0.33
+    },
+    {
+      "index": 8,
+      "token_count": 485,
+      "position_ratio": 0.386
+    },
+    {
+      "index": 9,
+      "token_count": 499,
+      "position_ratio": 0.441
+    },
+    {
+      "index": 10,
+      "token_count": 442,
+      "position_ratio": 0.495
+    },
+    {
+      "index": 11,
+      "token_count": 489,
+      "position_ratio": 0.546
+    },
+    {
+      "index": 12,
+      "token_count": 476,
+      "position_ratio": 0.601
+    },
+    {
+      "index": 13,
+      "token_count": 478,
+      "position_ratio": 0.657
+    },
+    {
+      "index": 14,
+      "token_count": 479,
+      "position_ratio": 0.71
+    },
+    {
+      "index": 15,
+      "token_count": 476,
+      "position_ratio": 0.764
+    },
+    {
+      "index": 16,
+      "token_count": 468,
+      "position_ratio": 0.818
+    },
+    {
+      "index": 17,
+      "token_count": 491,
+      "position_ratio": 0.87
+    },
+    {
+      "index": 18,
+      "token_count": 480,
+      "position_ratio": 0.924
+    },
+    {
+      "index": 19,
+      "token_count": 493,
+      "position_ratio": 0.975
+    }
+  ],
+  "map_outputs": [
+    {
+      "chunk_index": 1,
+      "chunk_tokens": 482,
+      "position_ratio": 0.025,
+      "summary": "The Child Care and Development Block Grant Act, reauthorized in 2014, focuses on improving child-care quality and family services. In 2016, OCC published CCDF regulations to clarify implementation and align with Head Start regulations, including background checks and inspections. These rules mandate state lead agencies to implement internal controls, train providers, and prevent fraud. OCC, part of ACF, administers the program with states, requiring each to submit a 3-year State Plan detailing expenditures and lead agency responsibilities. States must report CCDF funding and child-care service data to OCC.",
+      "summary_tokens": 119,
+      "elapsed_sec": 10.51,
+      "prompt_eval_count": 590,
+      "eval_count": 120
+    },
+    {
+      "chunk_index": 2,
+      "chunk_tokens": 457,
+      "position_ratio": 0.074,
+      "summary": "The OCC provides states with a Plan Preprint template for developing State Plans, which includes instructions and new CCDF regulatory requirements added in September 2016. For fiscal years 2019-2021, the Plan Preprint consists of eight sections and requires states to describe internal controls and report on program-integrity activities. OCC reviews and approves State Plans, with the Program Operations Division and regional offices working together. CCDF is a high-priority program under IPERIA, requiring states to estimate and report improper payments. For fiscal year 2019, the CCDF gross improper payment estimate was approximately $325 million, with an estimated improper payment rate of 4.53 percent.",
+      "summary_tokens": 148,
+      "elapsed_sec": 11.48,
+      "prompt_eval_count": 565,
+      "eval_count": 149
+    },
+    {
+      "chunk_index": 3,
+      "chunk_tokens": 493,
+      "position_ratio": 0.124,
+      "summary": "OCC oversees states' compliance with improper-payment error rate procedures, approving documents, conducting reviews, and approving final reports and CAP submissions. States must submit a CAP if their error rate reaches 10% or higher, detailing corrective actions. Annual updates are required if corrective actions are incomplete or the error rate remains high. OCC launched a Monitoring System in 2019 to review states annually, focusing on 11 topic areas, including program integrity, over a 3-year period. Monitoring is conducted on a rolling basis, with one-third of states monitored each fiscal year, avoiding overlap with improper-payment report submission years. Fraud risk is distinct from fraud occurrence, existing when conditions enable, incentivize, or rationalize fraudulent activity, even in its absence.",
+      "summary_tokens": 153,
+      "elapsed_sec": 11.94,
+      "prompt_eval_count": 601,
+      "eval_count": 154
+    },
+    {
+      "chunk_index": 4,
+      "chunk_tokens": 467,
+      "position_ratio": 0.174,
+      "summary": "According to federal standards, executive-branch agency managers must manage fraud risks and implement practices to combat them. The Government Accountability Office (GAO) issued the Fraud Risk Framework in July 2015, providing key components and leading practices for agency managers. The Fraud Reduction and Data Analytics Act of 2015, enacted in June 2016, required the Office of Management and Budget (OMB) to establish guidelines incorporating these practices. In July 2016, OMB published guidance on enterprise risk management and internal controls, affirming the use of Fraud Risk Framework practices. During the fiscal years 2019-2021, the Office of Child Support Enforcement (OCC) reviewed and approved State Plans but lacked written policies to ensure consistency and knowledge retention. Most State Plans did not report the requested results of program-integrity activities, despite OCC's continued requests.",
+      "summary_tokens": 184,
+      "elapsed_sec": 13.46,
+      "prompt_eval_count": 575,
+      "eval_count": 185
+    },
+    {
+      "chunk_index": 5,
+      "chunk_tokens": 472,
+      "position_ratio": 0.225,
+      "summary": "OCC did not have sufficient information to assess the effectiveness of states in ensuring the CCDF program's integrity without additional steps. For fiscal years 2019-2021, OCC reviewed and approved State Plans through a process involving initial completeness checks and detailed content reviews, focusing on clarity, consistency, and compliance. OCC used a validation form with checkboxes for each State Plan subsection but lacked finalized written policies for the review process. Instead, OCC provided training materials and draft documents that encouraged staff discussion but did not serve as official guidelines. These documents had significant limitations in explaining the review process to staff.",
+      "summary_tokens": 122,
+      "elapsed_sec": 10.24,
+      "prompt_eval_count": 580,
+      "eval_count": 123
+    },
+    {
+      "chunk_index": 6,
+      "chunk_tokens": 465,
+      "position_ratio": 0.276,
+      "summary": "The Office of the Comptroller of the Currency (OCC) provided a three-page summary protocol instead of a detailed, continuous guidance document for State Plan reviews. This protocol documented internal meetings from September 2018 to December 2018 but did not outline future review processes. In contrast, a more-detailed draft procedure developed in August 2018 was intended to guide future reviews, recognizing regional variations and including steps for resolving State Plan questions. However, due to workload and regional differences, OCC did not finalize or distribute this draft, leaving staff without formal policies for the 2019-2021 review period. OCC officials justified this approach by emphasizing the need for flexibility to adapt to staffing changes and regional differences.",
+      "summary_tokens": 154,
+      "elapsed_sec": 11.81,
+      "prompt_eval_count": 573,
+      "eval_count": 155
+    },
+    {
+      "chunk_index": 7,
+      "chunk_tokens": 496,
+      "position_ratio": 0.33,
+      "summary": "OCC officials emphasized the need for regional offices to adjust processes flexibly to accommodate varying state responsiveness and evaluate State Plans. OCC can establish common written policies while maintaining flexibility, as demonstrated by its August 2018 draft procedure. According to the Standards for Internal Control in the Federal Government, OCC should implement control activities through policies, communicate them to personnel, and maintain documentation of its internal control system. Without established policies, OCC risks losing organizational knowledge due to staffing changes and lacks a means to ensure staff follow appropriate protocols. In response to a 2016 HHS OIG report, OCC added a new instruction to State Plans to report program-integrity and fraud-fighting activities.",
+      "summary_tokens": 139,
+      "elapsed_sec": 11.18,
+      "prompt_eval_count": 604,
+      "eval_count": 140
+    },
+    {
+      "chunk_index": 8,
+      "chunk_tokens": 485,
+      "position_ratio": 0.386,
+      "summary": "The HHS OIG recommended collecting data on program-integrity and fraud-fighting results to monitor states' CCDF program efforts. OCC officials emphasized the importance of this data for understanding national trends and informing technical assistance. However, 43 out of 51 (84%) approved State Plans did not report these results, while 8 did. OCC approved the Plans without the required information due to instructions in the Plan Preprint being marked as informational. OCC will request this information in future Plans but lacks a clear definition of \"results\" and has not communicated this requirement effectively to states or staff.",
+      "summary_tokens": 121,
+      "elapsed_sec": 10.15,
+      "prompt_eval_count": 593,
+      "eval_count": 122
+    },
+    {
+      "chunk_index": 9,
+      "chunk_tokens": 499,
+      "position_ratio": 0.441,
+      "summary": "OCC did not communicate its specific informational needs to states or staff, lacking internal criteria and written guidance. This omission, according to Standards for Internal Control in the Federal Government, limits OCC's ability to obtain quality information about state program-integrity efforts. Since 2013, seven states with high improper-payment rates have submitted 14 corrective action plans, but OCC lacks documented criteria to review these plans effectively. Without clear procedures for follow-up, OCC risks not ensuring states address root causes of improper payments, as required by federal statutes like IPERA.",
+      "summary_tokens": 112,
+      "elapsed_sec": 9.75,
+      "prompt_eval_count": 607,
+      "eval_count": 113
+    },
+    {
+      "chunk_index": 10,
+      "chunk_tokens": 442,
+      "position_ratio": 0.495,
+      "summary": "Section 10 of the report discusses the implementation of Corrective Action Plans (CAPs) under the Child Care and Development Fund (CCDF) regulations. States must develop CAPs if their improper-payment error rates exceed 10%. The Office of Management and Budget (OMB) guidance emphasizes that corrective actions should address root causes and be effectively implemented. The OCC's CAP Review Tool evaluates CAPs but lacks specific criteria for assessing whether actions target root causes or are effectively implemented. States are given flexibility in identifying corrective actions, but federal agencies must ensure these actions are aimed at root causes and effectively implemented according to OMB guidance. Despite this, seven out of seven states subject to CAPs reduced their error rates to below 10%.",
+      "summary_tokens": 148,
+      "elapsed_sec": 11.65,
+      "prompt_eval_count": 551,
+      "eval_count": 149
+    },
+    {
+      "chunk_index": 11,
+      "chunk_tokens": 489,
+      "position_ratio": 0.546,
+      "summary": "OCC bases its determination on states' self-reported error rates or voluntary sample reviews, but does not independently verify these reports. The review of 14 CAPs since 2013 revealed one state consistently proposing the same error-rate reduction targets over three years, highlighting the need for targeted and effective corrective actions. OCC lacks guidance to ensure proposed actions address root causes and are implemented effectively. Written policies for CAP follow-up are not in place, and OCC plans to develop them, though no timeline is provided. OCC uses a Monitoring System to oversee states' program-integrity activities, with plans to formalize this process.",
+      "summary_tokens": 125,
+      "elapsed_sec": 11.01,
+      "prompt_eval_count": 598,
+      "eval_count": 126
+    },
+    {
+      "chunk_index": 12,
+      "chunk_tokens": 476,
+      "position_ratio": 0.601,
+      "summary": "The OCC uses two tools, the Compliance Demonstration Packet and Data Collection Tool, in its Monitoring System to assess state compliance with CCDF regulations. States outline their compliance plans and provide evidence, such as policies and manuals, during the previsit phase, and through interviews and system demonstrations during the on-site visit phase. OCC staff record observations and determine if additional follow-up is needed using the Data Collection Tool. States have flexibility in proposing documents and methods to demonstrate compliance, with OCC collecting state-specific information. The Monitoring System's primary goal is to ensure compliance with approved State Plans, not to evaluate the efficacy of these plans. OCC staff develop specific questions and look for evidence of plan implementation, aiming for internal consistency in evaluating the appropriateness of provided documentation.",
+      "summary_tokens": 151,
+      "elapsed_sec": 12.44,
+      "prompt_eval_count": 585,
+      "eval_count": 152
+    },
+    {
+      "chunk_index": 13,
+      "chunk_tokens": 478,
+      "position_ratio": 0.657,
+      "summary": "Section 13 highlights the lack of specific criteria for OCC staff to assess the effectiveness of states' program-integrity activities. OCC relies primarily on CCDF regulations and State Plans, which do not provide such criteria. OCC is responsible for monitoring states' compliance with CCDF regulations, which require states to describe effective internal controls in their State Plans. The Fraud Risk Framework recommends examining the suitability and effectiveness of fraud controls. Without these criteria, OCC cannot ensure the effectiveness of states' internal controls for program integrity. In response to a 2016 HHS OIG report, OCC developed the Grantee Internal Controls Self-Assessment Instrument in 2010, which includes five sections to help states evaluate their program-integrity and fraud-fighting activities.",
+      "summary_tokens": 152,
+      "elapsed_sec": 12.27,
+      "prompt_eval_count": 587,
+      "eval_count": 153
+    },
+    {
+      "chunk_index": 14,
+      "chunk_tokens": 479,
+      "position_ratio": 0.71,
+      "summary": "As of August 2019, 19 states have completed the Self-Assessment Instrument since its inception, according to OCC officials. States self-identify their risks and choose which sections to complete, with OCC providing optional technical assistance, including on-site facilitated discussions. States have improved implementation processes and reduced improper-payment error rates. OCC also developed the Fraud Toolkit, a series of electronic spreadsheets for states to assess their fraud risk management activities, with OCC providing the tool but not further involvement. Both tools are intended as technical-assistance rather than data-collection instruments.",
+      "summary_tokens": 114,
+      "elapsed_sec": 10.19,
+      "prompt_eval_count": 588,
+      "eval_count": 115
+    },
+    {
+      "chunk_index": 15,
+      "chunk_tokens": 476,
+      "position_ratio": 0.764,
+      "summary": "OCC officials stated they need OMB approval to formally collect information from states using Fraud Risk Framework tools. OCC aims to provide technical assistance without imposing additional reporting burdens, but this could deter state participation. No cost-benefit analysis has been conducted for collecting such information. Leading practices include monitoring, data collection, and adapting activities. Management retains responsibility for monitoring internal controls, even when external parties perform specific tasks. OCC may miss opportunities to enhance fraud risk management by not evaluating the feasibility of collecting information from Self-Assessment Instruments or the Fraud Toolkit. A comprehensive fraud risk assessment for the CCDF has not been completed, hindering the development of an effective antifraud strategy.",
+      "summary_tokens": 134,
+      "elapsed_sec": 11.5,
+      "prompt_eval_count": 585,
+      "eval_count": 135
+    },
+    {
+      "chunk_index": 16,
+      "chunk_tokens": 468,
+      "position_ratio": 0.818,
+      "summary": "The Assess component of the Fraud Risk Framework mandates regular fraud risk assessments and the creation of a fraud risk profile. Leading practices include tailoring assessments to specific programs, conducting them at regular intervals, and involving stakeholders. ACF is developing a Fraud Risk Assessment template, with the CCDF serving as a pilot program, and expects to complete it by the end of the first quarter of fiscal year 2020. The process is on hold due to competing priorities but is scheduled to resume by December 2019. The initial assessment of the CCDF is expected by the end of the third quarter of fiscal year 2020.",
+      "summary_tokens": 130,
+      "elapsed_sec": 11.15,
+      "prompt_eval_count": 577,
+      "eval_count": 131
+    },
+    {
+      "chunk_index": 17,
+      "chunk_tokens": 491,
+      "position_ratio": 0.87,
+      "summary": "Until ACF finalizes its template and conducts a risk assessment for the CCDF, ACF cannot develop a fraud risk profile, essential for designing specific control activities. OCC lacks written policies for State Plan review and approval, limiting staff protocols and knowledge retention. Most State Plans from 2019-2021 did not report program-integrity activity results, and OCC has not defined what constitutes these results. Without criteria for reviewing Corrective Action Plans (CAPs), OCC cannot ensure proposed actions address root causes of improper payments. Additionally, OCC lacks policies for CAP follow-up, further increasing the risk of improper payments.",
+      "summary_tokens": 126,
+      "elapsed_sec": 11.1,
+      "prompt_eval_count": 600,
+      "eval_count": 127
+    },
+    {
+      "chunk_index": 18,
+      "chunk_tokens": 480,
+      "position_ratio": 0.924,
+      "summary": "OCC plans to develop a written protocol for the CAP follow-up process but lacks a specific timeline. Establishing these policies will ensure consistent oversight and monitoring. Currently, OCC’s Monitoring System lacks criteria to assess the effectiveness of states' program-integrity control activities, hindering the assurance of their effectiveness. OCC also does not plan to collect data from technical-assistance tools to monitor these activities, and has not evaluated the feasibility of doing so. Without a fraud risk assessment for the CCDF, OCC risks having an unsuitable and untargeted antifraud strategy. Nine recommendations are made, including establishing internal and external communication of informational needs related to program-integrity activities.",
+      "summary_tokens": 134,
+      "elapsed_sec": 11.6,
+      "prompt_eval_count": 589,
+      "eval_count": 135
+    },
+    {
+      "chunk_index": 19,
+      "chunk_tokens": 493,
+      "position_ratio": 0.975,
+      "summary": "The report recommends the Director of OCC to develop criteria for reviewing state CAPs, timely complete policies for CAP follow-up, and assess the effectiveness of states' program-integrity control activities. It also suggests evaluating the use of the Self-Assessment Instrument and Fraud Toolkit for monitoring effectiveness. Additionally, the Assistant Secretary for ACF is advised to conduct a fraud risk assessment and develop an antifraud strategy. HHS concurred with these recommendations and provided technical comments that were incorporated. The report will be publicly released 30 days after the report date and is available on the GAO website. Key contributors to the report are listed in the appendix.",
+      "summary_tokens": 129,
+      "elapsed_sec": 11.38,
+      "prompt_eval_count": 602,
+      "eval_count": 130
+    }
+  ],
+  "map_elapsed_sec": 214.81,
+  "reduce_output": {
+    "summary": "The Child Care and Development Block Grant Act, reauthorized in 2014, aims to enhance child-care quality and family services, with the Office of Child Support Enforcement (OCC) administering the program. The report highlights significant challenges in ensuring the integrity of state programs, particularly in reducing improper payment rates. For fiscal years 2019-2021, the gross improper payment estimate was approximately $325 million, with an estimated improper payment rate of 4.53 percent. The OCC oversees states' compliance with improper-payment error rate procedures, approving documents, conducting reviews, and approving final reports and CAP submissions. States must submit a Corrective Action Plan (CAP) if their error rate reaches 10% or higher, detailing corrective actions. Annual updates are required if corrective actions are incomplete or the error rate remains high. The OCC launched a Monitoring System in 2019 to enhance oversight.\n\nDespite states reducing their error rates to below 10%, the report identifies critical gaps in the OCC's ability to effectively monitor and evaluate state CAPs. Since 2013, seven states with high improper-payment rates have submitted 14 CAPs, but the OCC lacks documented procedures to review these plans, potentially leading to ineffective follow-up and failure to address root causes of improper payments. The OCC's CAP Review Tool lacks specific criteria for assessing whether actions target root causes or are effectively implemented. The report also notes that ACF cannot finalize its template and conduct a risk assessment for the CCDF until these issues are addressed, which is crucial for designing specific control activities to prevent fraud. Additionally, the OCC lacks written policies for State Plan review and approval, limiting staff protocols and knowledge retention. The absence of criteria for reviewing CAPs and follow-up policies further exacerbates the risk of improper payments. Most State Plans from 2019-2021 did not report program-integrity activity results, and OCC has not defined what constitutes these results, further complicating oversight.\n\nThe report recommends that the OCC establish clear criteria and written guidance for reviewing and following up on CAPs, develop comprehensive policies for State Plan review and approval, and define what constitutes program-integrity activity results. Additionally, ACF should finalize its template and conduct a risk assessment for the CCDF to design specific control activities to prevent fraud. Establishing a specific timeline for developing these protocols is essential to ensure the effectiveness of the program and reduce improper payments.",
+    "summary_tokens": 499,
+    "reduce_input_tokens": 677,
+    "reduce_levels": 2,
+    "intermediate_summaries": [
+      "The Child Care and Development Block Grant Act, reauthorized in 2014, aims to enhance child-care quality and family services. The Office of Child Support Enforcement (OCC), part of the Administration for Children and Families (ACF), administers the program, requiring states to submit a 3-year State Plan detailing expenditures and lead agency responsibilities. The OCC provides a Plan Preprint template for developing these plans, which include instructions and new regulatory requirements, and reviews and approves them. For fiscal years 2019-2021, the gross improper payment estimate was approximately $325 million, with an estimated improper payment rate of 4.53 percent.\n\nOCC oversees states' compliance with improper-payment error rate procedures, approving documents, conducting reviews, and approving final reports and CAP submissions. States must submit a Corrective Action Plan (CAP) if their error rate reaches 10% or higher, detailing corrective actions. Annual updates are required if corrective actions are incomplete or the error rate remains high. OCC launched a Monitoring System in 201",
+      "The Office of Child Support Enforcement (OCC) faces significant challenges in ensuring the integrity of state programs, particularly regarding the reduction of improper payment rates. The report identifies a critical gap in the OCC's ability to effectively monitor and evaluate state corrective action plans (CAPs) due to a lack of clear criteria and written guidance. Since 2013, seven states with high improper-payment rates have submitted 14 CAPs, but the OCC lacks documented procedures to review these plans, potentially leading to ineffective follow-up and failure to address root causes of improper payments.\n\nSection 2 of the report details the implementation of CAPs under the Child Care and Development Fund (CCDF) regulations. While states are required to develop CAPs if their error rates exceed 10%, the OCC's CAP Review Tool lacks specific criteria for assessing whether actions target root causes or are effectively implemented. Despite this, all seven states subject to CAPs have reduced their error rates to below 10%. However, the absence of clear criteria and follow-up procedures poses a risk to the effectiveness of these plans.\n\nSection",
+      "The executive summary for the report highlights critical issues and recommendations related to the Child Care and Development Fund (CCDF) program integrity and fraud prevention efforts. The report identifies significant gaps in the Office of Child Care (OCC) and Administration for Children and Families (ACF) processes, emphasizing the need for comprehensive policy development and risk assessment.\n\nInitially, the report notes that ACF cannot finalize its template and conduct a risk assessment for the CCDF until these issues are addressed. This is crucial for designing specific control activities to prevent fraud. Additionally, OCC lacks written policies for State Plan review and approval, which limits staff protocols and knowledge retention. The absence of criteria for reviewing Corrective Action Plans (CAPs) and follow-up policies further exacerbates the risk of improper payments. Most State Plans from 2019-2021 did not report program-integrity activity results, and OCC has not defined what constitutes these results, further complicating oversight.\n\nThe second section of the report outlines ongoing efforts by OCC to develop written protocols for CAP follow-up but lacks a specific timeline. Establishing"
+    ],
+    "reduce_elapsed_sec": 108.08,
+    "prompt_eval_count": 815,
+    "eval_count": 500,
+    "shuffled": false
+  },
+  "summary": "The Child Care and Development Block Grant Act, reauthorized in 2014, aims to enhance child-care quality and family services, with the Office of Child Support Enforcement (OCC) administering the program. The report highlights significant challenges in ensuring the integrity of state programs, particularly in reducing improper payment rates. For fiscal years 2019-2021, the gross improper payment estimate was approximately $325 million, with an estimated improper payment rate of 4.53 percent. The OCC oversees states' compliance with improper-payment error rate procedures, approving documents, conducting reviews, and approving final reports and CAP submissions. States must submit a Corrective Action Plan (CAP) if their error rate reaches 10% or higher, detailing corrective actions. Annual updates are required if corrective actions are incomplete or the error rate remains high. The OCC launched a Monitoring System in 2019 to enhance oversight.\n\nDespite states reducing their error rates to below 10%, the report identifies critical gaps in the OCC's ability to effectively monitor and evaluate state CAPs. Since 2013, seven states with high improper-payment rates have submitted 14 CAPs, but the OCC lacks documented procedures to review these plans, potentially leading to ineffective follow-up and failure to address root causes of improper payments. The OCC's CAP Review Tool lacks specific criteria for assessing whether actions target root causes or are effectively implemented. The report also notes that ACF cannot finalize its template and conduct a risk assessment for the CCDF until these issues are addressed, which is crucial for designing specific control activities to prevent fraud. Additionally, the OCC lacks written policies for State Plan review and approval, limiting staff protocols and knowledge retention. The absence of criteria for reviewing CAPs and follow-up policies further exacerbates the risk of improper payments. Most State Plans from 2019-2021 did not report program-integrity activity results, and OCC has not defined what constitutes these results, further complicating oversight.\n\nThe report recommends that the OCC establish clear criteria and written guidance for reviewing and following up on CAPs, develop comprehensive policies for State Plan review and approval, and define what constitutes program-integrity activity results. Additionally, ACF should finalize its template and conduct a risk assessment for the CCDF to design specific control activities to prevent fraud. Establishing a specific timeline for developing these protocols is essential to ensure the effectiveness of the program and reduce improper payments.",
+  "summary_tokens": 499,
+  "total_elapsed_sec": 322.89
+}

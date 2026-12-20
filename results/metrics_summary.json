@@ -1,0 +1,589 @@
+{
+  "document_stats": {
+    "dataset": "ccdv/govreport-summarization",
+    "source_index": 8,
+    "doc_tokens": 9027,
+    "doc_words": 7508,
+    "ref_tokens": 607,
+    "ref_words": 480,
+    "context_overflow_ratio": 4.41
+  },
+  "positional_keywords": {
+    "beginning": [
+      "child",
+      "care",
+      "approving",
+      "regional",
+      "period",
+      "summary",
+      "reviewed",
+      "occur",
+      "children",
+      "ccdbg",
+      "processes",
+      "finalized",
+      "procedure",
+      "september",
+      "reports",
+      "providers",
+      "occurred",
+      "differences",
+      "administer",
+      "accommodate",
+      "2021",
+      "draft",
+      "grant",
+      "documents",
+      "among"
+    ],
+    "middle": [
+      "reviewers",
+      "evidence",
+      "subject",
+      "propose",
+      "packet",
+      "demonstration",
+      "trends",
+      "national",
+      "limited",
+      "ipera",
+      "individual",
+      "discussions",
+      "demonstrate",
+      "root",
+      "implemented",
+      "corrective",
+      "caps",
+      "compliance",
+      "aimed",
+      "suitability",
+      "specificity",
+      "seven",
+      "rulemaking",
+      "reported",
+      "reduced"
+    ],
+    "end": [
+      "instrument",
+      "assessment",
+      "director",
+      "recommendation",
+      "self",
+      "profile",
+      "toolkit",
+      "available",
+      "template",
+      "prioritized",
+      "feasibility",
+      "cost",
+      "benefits",
+      "assessments",
+      "tools",
+      "strategy",
+      "related",
+      "recommendations",
+      "making",
+      "facilitated",
+      "expects",
+      "assistant",
+      "addressing",
+      "adapt",
+      "technical"
+    ]
+  },
+  "reference_positional_coverage": {
+    "beginning": {
+      "matched_count": 10,
+      "total_keywords": 25,
+      "coverage_pct": 40.0,
+      "matched_terms": [
+        "child",
+        "care",
+        "approving",
+        "period",
+        "reviewed",
+        "processes",
+        "reports",
+        "2021",
+        "grant",
+        "among"
+      ]
+    },
+    "middle": {
+      "matched_count": 6,
+      "total_keywords": 25,
+      "coverage_pct": 24.0,
+      "matched_terms": [
+        "root",
+        "implemented",
+        "corrective",
+        "caps",
+        "aimed",
+        "seven"
+      ]
+    },
+    "end": {
+      "matched_count": 3,
+      "total_keywords": 25,
+      "coverage_pct": 12.0,
+      "matched_terms": [
+        "recommendations",
+        "making",
+        "technical"
+      ]
+    }
+  },
+  "runs": {
+    "truncated_baseline": {
+      "label": "Truncated Baseline",
+      "rouge": {
+        "rouge1": {
+          "precision": 63.22,
+          "recall": 33.6,
+          "f1": 43.88
+        },
+        "rouge2": {
+          "precision": 15.38,
+          "recall": 8.16,
+          "f1": 10.67
+        },
+        "rougeL": {
+          "precision": 25.29,
+          "recall": 13.44,
+          "f1": 17.55
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 12,
+          "total_keywords": 25,
+          "coverage_pct": 48.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "approving",
+            "period",
+            "summary",
+            "children",
+            "ccdbg",
+            "reports",
+            "providers",
+            "2021",
+            "grant",
+            "documents"
+          ]
+        },
+        "middle": {
+          "matched_count": 1,
+          "total_keywords": 25,
+          "coverage_pct": 4.0,
+          "matched_terms": [
+            "compliance"
+          ]
+        },
+        "end": {
+          "matched_count": 1,
+          "total_keywords": 25,
+          "coverage_pct": 4.0,
+          "matched_terms": [
+            "technical"
+          ]
+        }
+      },
+      "summary_words": 254,
+      "num_chunks": 1,
+      "total_elapsed_sec": 34.52,
+      "coverage_pct": 13.83
+    },
+    "map_reduce_500": {
+      "label": "Map-Reduce (500 tok)",
+      "rouge": {
+        "rouge1": {
+          "precision": 63.57,
+          "recall": 51.53,
+          "f1": 56.92
+        },
+        "rouge2": {
+          "precision": 19.14,
+          "recall": 15.51,
+          "f1": 17.14
+        },
+        "rougeL": {
+          "precision": 22.86,
+          "recall": 18.53,
+          "f1": 20.47
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 7,
+          "total_keywords": 25,
+          "coverage_pct": 28.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "approving",
+            "reports",
+            "2021",
+            "grant",
+            "documents"
+          ]
+        },
+        "middle": {
+          "matched_count": 6,
+          "total_keywords": 25,
+          "coverage_pct": 24.0,
+          "matched_terms": [
+            "root",
+            "implemented",
+            "corrective",
+            "caps",
+            "compliance",
+            "seven"
+          ]
+        },
+        "end": {
+          "matched_count": 2,
+          "total_keywords": 25,
+          "coverage_pct": 8.0,
+          "matched_terms": [
+            "assessment",
+            "template"
+          ]
+        }
+      },
+      "summary_words": 386,
+      "chunk_size": 500,
+      "num_chunks": 19,
+      "map_elapsed_sec": 214.81,
+      "reduce_elapsed_sec": 108.08,
+      "reduce_levels": 2,
+      "total_elapsed_sec": 322.89
+    },
+    "map_reduce_1000": {
+      "label": "Map-Reduce (1000 tok)",
+      "rouge": {
+        "rouge1": {
+          "precision": 56.85,
+          "recall": 50.71,
+          "f1": 53.61
+        },
+        "rouge2": {
+          "precision": 16.93,
+          "recall": 15.1,
+          "f1": 15.97
+        },
+        "rougeL": {
+          "precision": 19.86,
+          "recall": 17.72,
+          "f1": 18.73
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 8,
+          "total_keywords": 25,
+          "coverage_pct": 32.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "period",
+            "summary",
+            "children",
+            "reports",
+            "2021",
+            "grant"
+          ]
+        },
+        "middle": {
+          "matched_count": 0,
+          "total_keywords": 25,
+          "coverage_pct": 0.0,
+          "matched_terms": []
+        },
+        "end": {
+          "matched_count": 6,
+          "total_keywords": 25,
+          "coverage_pct": 24.0,
+          "matched_terms": [
+            "assessment",
+            "self",
+            "feasibility",
+            "strategy",
+            "recommendations",
+            "addressing"
+          ]
+        }
+      },
+      "summary_words": 420,
+      "chunk_size": 1000,
+      "num_chunks": 10,
+      "map_elapsed_sec": 188.96,
+      "reduce_elapsed_sec": 111.86,
+      "reduce_levels": 2,
+      "total_elapsed_sec": 300.82
+    },
+    "map_reduce_1500": {
+      "label": "Map-Reduce (1500 tok)",
+      "rouge": {
+        "rouge1": {
+          "precision": 58.19,
+          "recall": 53.56,
+          "f1": 55.78
+        },
+        "rouge2": {
+          "precision": 21.95,
+          "recall": 20.2,
+          "f1": 21.04
+        },
+        "rougeL": {
+          "precision": 23.23,
+          "recall": 21.38,
+          "f1": 22.27
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 10,
+          "total_keywords": 25,
+          "coverage_pct": 40.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "regional",
+            "reviewed",
+            "ccdbg",
+            "procedure",
+            "differences",
+            "2021",
+            "draft",
+            "grant"
+          ]
+        },
+        "middle": {
+          "matched_count": 12,
+          "total_keywords": 25,
+          "coverage_pct": 48.0,
+          "matched_terms": [
+            "reviewers",
+            "packet",
+            "demonstration",
+            "root",
+            "implemented",
+            "corrective",
+            "caps",
+            "compliance",
+            "aimed",
+            "seven",
+            "reported",
+            "reduced"
+          ]
+        },
+        "end": {
+          "matched_count": 2,
+          "total_keywords": 25,
+          "coverage_pct": 8.0,
+          "matched_terms": [
+            "self",
+            "tools"
+          ]
+        }
+      },
+      "summary_words": 443,
+      "chunk_size": 1500,
+      "num_chunks": 7,
+      "map_elapsed_sec": 180.01,
+      "reduce_elapsed_sec": 63.73,
+      "reduce_levels": 1,
+      "total_elapsed_sec": 243.74
+    },
+    "ablation_shuffled_reduce": {
+      "label": "Ablation: Shuffled Reduce (1000 tok)",
+      "rouge": {
+        "rouge1": {
+          "precision": 55.01,
+          "recall": 50.31,
+          "f1": 52.55
+        },
+        "rouge2": {
+          "precision": 18.75,
+          "recall": 17.14,
+          "f1": 17.91
+        },
+        "rougeL": {
+          "precision": 20.71,
+          "recall": 18.94,
+          "f1": 19.79
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 8,
+          "total_keywords": 25,
+          "coverage_pct": 32.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "regional",
+            "summary",
+            "finalized",
+            "differences",
+            "2021",
+            "grant"
+          ]
+        },
+        "middle": {
+          "matched_count": 4,
+          "total_keywords": 25,
+          "coverage_pct": 16.0,
+          "matched_terms": [
+            "trends",
+            "national",
+            "compliance",
+            "reported"
+          ]
+        },
+        "end": {
+          "matched_count": 8,
+          "total_keywords": 25,
+          "coverage_pct": 32.0,
+          "matched_terms": [
+            "assessment",
+            "self",
+            "available",
+            "benefits",
+            "strategy",
+            "recommendations",
+            "making",
+            "technical"
+          ]
+        }
+      },
+      "summary_words": 439,
+      "num_chunks": 10,
+      "reduce_elapsed_sec": 110.35
+    },
+    "ablation_overlap_15pct": {
+      "label": "Ablation: 15% Overlap (1000 tok)",
+      "rouge": {
+        "rouge1": {
+          "precision": 54.11,
+          "recall": 48.27,
+          "f1": 51.02
+        },
+        "rouge2": {
+          "precision": 15.1,
+          "recall": 13.47,
+          "f1": 14.24
+        },
+        "rougeL": {
+          "precision": 21.69,
+          "recall": 19.35,
+          "f1": 20.45
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 8,
+          "total_keywords": 25,
+          "coverage_pct": 32.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "children",
+            "finalized",
+            "procedure",
+            "2021",
+            "draft",
+            "grant"
+          ]
+        },
+        "middle": {
+          "matched_count": 1,
+          "total_keywords": 25,
+          "coverage_pct": 4.0,
+          "matched_terms": [
+            "compliance"
+          ]
+        },
+        "end": {
+          "matched_count": 8,
+          "total_keywords": 25,
+          "coverage_pct": 32.0,
+          "matched_terms": [
+            "instrument",
+            "assessment",
+            "self",
+            "toolkit",
+            "tools",
+            "strategy",
+            "recommendations",
+            "technical"
+          ]
+        }
+      },
+      "summary_words": 419,
+      "num_chunks": 11,
+      "total_elapsed_sec": 354.97
+    },
+    "ablation_fixed_tokens": {
+      "label": "Ablation: Fixed-Token Split (1000 tok)",
+      "rouge": {
+        "rouge1": {
+          "precision": 65.98,
+          "recall": 39.1,
+          "f1": 49.1
+        },
+        "rouge2": {
+          "precision": 20.34,
+          "recall": 12.04,
+          "f1": 15.13
+        },
+        "rougeL": {
+          "precision": 24.4,
+          "recall": 14.46,
+          "f1": 18.16
+        }
+      },
+      "positional_coverage": {
+        "beginning": {
+          "matched_count": 7,
+          "total_keywords": 25,
+          "coverage_pct": 28.0,
+          "matched_terms": [
+            "child",
+            "care",
+            "summary",
+            "ccdbg",
+            "processes",
+            "finalized",
+            "grant"
+          ]
+        },
+        "middle": {
+          "matched_count": 3,
+          "total_keywords": 25,
+          "coverage_pct": 12.0,
+          "matched_terms": [
+            "corrective",
+            "caps",
+            "aimed"
+          ]
+        },
+        "end": {
+          "matched_count": 3,
+          "total_keywords": 25,
+          "coverage_pct": 12.0,
+          "matched_terms": [
+            "assessment",
+            "template",
+            "recommendations"
+          ]
+        }
+      },
+      "summary_words": 281,
+      "num_chunks": 10,
+      "total_elapsed_sec": 361.25
+    }
+  }
+}
