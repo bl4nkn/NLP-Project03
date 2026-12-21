@@ -1,11 +1,4 @@
-"""
-Evaluation metrics for long document summarization:
-1. ROUGE-1, ROUGE-2, and ROUGE-L (Precision, Recall, F1) via `rouge_score`.
-2. Positional Information Coverage ("Lost in the Middle" analysis):
-   splits the source document into Beginning (0-33%), Middle (33-66%), and
-   End (66-100%) segments and measures how well each summary captures distinctive
-   content terms and reference facts from each segment.
-"""
+"""ROUGE and positional information coverage evaluation metrics."""
 
 from __future__ import annotations
 

@@ -1,10 +1,4 @@
-"""
-Token counting and truncation utilities.
-
-Uses the exact Qwen2.5 BPE tokenizer (via HuggingFace `transformers`) when available,
-with an automatic fallback to `tiktoken` (cl100k_base) so the pipeline always runs
-reliably even in offline environments.
-"""
+"""Token counting and truncation utilities."""
 
 from __future__ import annotations
 

@@ -1,17 +1,4 @@
-"""
-Semantically logical document chunking utilities for Map-Reduce summarization.
-
-Primary strategy (`chunk_by_paragraphs`):
-1. Splits the document into paragraphs on blank lines (or newlines).
-2. If an individual paragraph exceeds `max_chunk_tokens`, splits it along sentence
-   boundaries so sentences are not cut mid-word.
-3. Greedily packs units into chunks up to `max_chunk_tokens`, with optional
-   `overlap_tokens` carried from the tail of the previous chunk.
-
-Comparison strategy (`chunk_fixed_tokens`):
-- Naive fixed-token window splitting (used in defense ablation C1 to demonstrate
-  the effect of cutting sentences in the middle).
-"""
+"""Document chunking utilities for Map-Reduce summarization."""
 
 from __future__ import annotations
 
@@ -77,7 +64,7 @@ def chunk_by_paragraphs(
                 if counter.count(sent) <= max_chunk_tokens:
                     units.append(sent)
                 else:
-                    # Extremely rare fallback: hard token split for a giant run-on sentence
+                    # Fallback for single sentences exceeding max_chunk_tokens
                     ids = counter.encode(sent)
                     for i in range(0, len(ids), max_chunk_tokens):
                         units.append(counter.decode(ids[i : i + max_chunk_tokens]))
@@ -147,10 +134,7 @@ def chunk_fixed_tokens(
     overlap_tokens: int = 0,
     counter: TokenCounter | None = None,
 ) -> List[Chunk]:
-    """
-    Naive fixed-token chunker that slices raw token IDs without respecting
-    paragraph or sentence boundaries (used for ablation comparison).
-    """
+    """Split text into fixed-size token windows regardless of sentence boundaries."""
     counter = counter or get_token_counter()
     ids = counter.encode(text)
     step = max(1, chunk_tokens - overlap_tokens)

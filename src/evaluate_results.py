@@ -1,13 +1,4 @@
-"""
-Evaluate all experiment outputs against the human-written reference summary:
-- Computes ROUGE-1, ROUGE-2, and ROUGE-L (Precision, Recall, F1) for every run.
-- Computes Beginning / Middle / End positional keyword coverage ("Lost in the Middle").
-- Generates publication-quality matplotlib plots in `results/`:
-    1. rouge_comparison.png       (Baseline vs Map-Reduce variants)
-    2. chunk_size_tradeoff.png    (Chunk size vs ROUGE-L & Runtime)
-    3. position_coverage.png      (Beginning / Middle / End coverage: Reference vs Baseline vs Map-Reduce)
-- Saves `results/metrics_summary.json`.
-"""
+"""Evaluation and plotting script for summarization experiments."""
 
 from __future__ import annotations
 

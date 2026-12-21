@@ -1,11 +1,4 @@
-"""
-Central configuration for NLP Project III:
-Long Document Summarization & Context Window Management.
-
-All reproducibility parameters (model, quantization, seed, context window,
-chunk sizes, and prompts) are defined here so every script and notebook cell
-uses the exact same settings.
-"""
+"""Project configuration and reproducibility parameters."""
 
 from pathlib import Path
 
@@ -18,41 +11,41 @@ DOCUMENT_JSON = DATA_DIR / "document.json"
 DOCUMENT_TXT = DATA_DIR / "document.txt"
 REFERENCE_TXT = DATA_DIR / "reference_summary.txt"
 
-# Dataset settings (GovReport: long US GAO / CRS reports with human-written summaries)
+# Dataset settings
 DATASET_NAME = "ccdv/govreport-summarization"
 DATASET_SPLIT = "test"
 TARGET_MIN_TOKENS = 6500
 TARGET_MAX_TOKENS = 9500
 DATASET_SEED = 42
 
-# Local LLM (Ollama) settings — zero cloud APIs
-MODEL_NAME = "qwen2.5:7b"        # 7.6B parameters, Q4_K_M quantization
+# Local LLM (Ollama) settings
+MODEL_NAME = "qwen2.5:7b"
 QUANTIZATION = "Q4_K_M"
-MODEL_MAX_CTX = 32768            # Model architectural maximum context length
+MODEL_MAX_CTX = 32768
 OLLAMA_VERSION = "0.40.23"
 
-# Tokenizer used for accurate local token counting (Qwen2.5 BPE, tiktoken fallback)
+# Tokenizer settings
 TOKENIZER_NAME = "Qwen/Qwen2.5-7B-Instruct"
 
-# Fixed generation parameters for reproducibility
+# Generation parameters
 GENERATION_SEED = 42
 TEMPERATURE = 0.2
-NUM_CTX = 2048                   # Deliberately smaller than the ~7-9k token document
-MAP_MAX_TOKENS = 220             # Max output tokens per chunk summary (Map phase)
-REDUCE_MAX_TOKENS = 550          # Max output tokens for final master summary (Reduce phase)
-BASELINE_MAX_TOKENS = 550        # Max output tokens for truncated baseline summary
+NUM_CTX = 2048
+MAP_MAX_TOKENS = 220
+REDUCE_MAX_TOKENS = 550
+BASELINE_MAX_TOKENS = 550
 
-# Context budget safety margin (leaves room for system prompt, user instructions, and output)
+# Context budget margins
 PROMPT_OVERHEAD_TOKENS = 250
-BASELINE_INPUT_BUDGET = NUM_CTX - BASELINE_MAX_TOKENS - PROMPT_OVERHEAD_TOKENS  # ~1248 tokens
-REDUCE_INPUT_BUDGET = NUM_CTX - REDUCE_MAX_TOKENS - PROMPT_OVERHEAD_TOKENS      # ~1248 tokens
+BASELINE_INPUT_BUDGET = NUM_CTX - BASELINE_MAX_TOKENS - PROMPT_OVERHEAD_TOKENS
+REDUCE_INPUT_BUDGET = NUM_CTX - REDUCE_MAX_TOKENS - PROMPT_OVERHEAD_TOKENS
 
-# Chunking experiment settings
+# Chunking settings
 PRIMARY_CHUNK_SIZE = 1000
 CHUNK_SIZES = [500, 1000, 1500]
 DEFAULT_OVERLAP_TOKENS = 0
 
-# Dedicated prompts for Map, Reduce, and Baseline phases
+# Summarization prompts
 MAP_SYSTEM_PROMPT = (
     "You are an expert technical analyst summarizing a single section of a long report. "
     "Extract the core facts, key entities, quantitative findings, and main arguments from this section. "

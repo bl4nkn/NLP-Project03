@@ -1,12 +1,4 @@
-"""
-Download and prepare a single reproducible long document (~7,000-9,000 tokens)
-with a human-written reference summary from `ccdv/govreport-summarization`.
-
-Saves:
-- data/document.json          (full text, reference summary, metadata, token stats)
-- data/document.txt           (raw source document)
-- data/reference_summary.txt  (human-written reference summary)
-"""
+"""Dataset preparation script for GovReport summarization."""
 
 from __future__ import annotations
 

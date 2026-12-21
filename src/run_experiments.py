@@ -1,14 +1,4 @@
-"""
-Run all summarization experiments for NLP Project III:
-1. Truncated Baseline (fits strictly within num_ctx=2048)
-2. Paragraph-aware Map-Reduce across three chunk sizes: 500, 1000 (primary), 1500 tokens
-3. Defense Ablations:
-   - C2: 15% overlap (150 tokens) at chunk_size=1000
-   - F1: Shuffled Reduce order on primary Map outputs
-   - C1: Naive fixed-token chunking (cuts sentences mid-way) at chunk_size=1000
-
-All outputs are cached as JSON in `results/` for reproducibility and fast re-evaluation.
-"""
+"""Experiment runner for baseline, Map-Reduce, and ablation studies."""
 
 from __future__ import annotations
 
@@ -73,16 +63,16 @@ def run_all(force: bool = False) -> None:
                 f"total time={res['total_elapsed_sec']}s"
             )
 
-    # 3. Defense Ablations
+    # 3. Ablation studies
     abl_path = RESULTS_DIR / "defense_ablations.json"
     if abl_path.exists() and not force:
         print(f"[Skip] {abl_path.name} already exists.")
     else:
-        print("\n=== 3. Running Defense Ablations ===")
+        print("\n=== 3. Running Ablation Studies ===")
         ablations = {}
 
-        # F1: Shuffled Reduce on primary Map outputs (fast single-call experiment)
-        print("  -> Ablation F1: Shuffled Reduce order (seed=99)...")
+        # Shuffled Reduce order on primary Map outputs
+        print("  -> Ablation: Shuffled Reduce order (seed=99)...")
         primary_map_outputs = mr_results[PRIMARY_CHUNK_SIZE]["map_outputs"]
         ablations["shuffled_reduce"] = reduce_phase(
             map_outputs=primary_map_outputs,
@@ -90,8 +80,8 @@ def run_all(force: bool = False) -> None:
             verbose=True,
         )
 
-        # C2: 15% overlap (150 tokens) at primary chunk size
-        print("  -> Ablation C2: 15% chunk overlap (150 tokens)...")
+        # 15% chunk overlap at primary chunk size
+        print("  -> Ablation: 15% chunk overlap (150 tokens)...")
         ablations["overlap_15pct"] = run_map_reduce(
             doc_text,
             max_chunk_tokens=PRIMARY_CHUNK_SIZE,
@@ -100,8 +90,8 @@ def run_all(force: bool = False) -> None:
             verbose=True,
         )
 
-        # C1: Fixed-token naive chunking (mid-sentence cuts)
-        print("  -> Ablation C1: Fixed-token naive chunking (1000 tokens)...")
+        # Fixed-token chunking comparison
+        print("  -> Ablation: Fixed-token chunking (1000 tokens)...")
         ablations["fixed_tokens_1000"] = run_map_reduce(
             doc_text,
             max_chunk_tokens=PRIMARY_CHUNK_SIZE,

@@ -1,13 +1,4 @@
-"""
-Local LLM summarization pipeline using Ollama (`qwen2.5:7b`, Q4_K_M).
-
-Implements:
-1. Truncated Baseline: summarizes only the document prefix that fits inside `num_ctx`.
-2. Map-Reduce Pipeline:
-   - Map phase: summarizes each semantic chunk independently.
-   - Reduce phase: combines all chunk summaries into a cohesive master summary,
-     with automatic hierarchical reduction if combined summaries exceed `REDUCE_INPUT_BUDGET`.
-"""
+"""Local LLM summarization pipeline using Ollama."""
 
 from __future__ import annotations
 

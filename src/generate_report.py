@@ -1,7 +1,4 @@
-"""
-Generate a clean, academic, max-4-page technical report PDF (`NLP_Project03_Report.pdf`)
-using ReportLab with DejaVuSans fonts (full UTF-8 glyph support) and embedded plots.
-"""
+"""Generate the technical report PDF (`NLP_Project03_Report.pdf`)."""
 
 from __future__ import annotations
 

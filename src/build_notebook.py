@@ -1,7 +1,4 @@
-"""
-Programmatically construct and execute `NLP_Project03.ipynb` so the notebook
-is clean, well-documented, self-contained for inspection, and fully reproducible.
-"""
+"""Build and execute `NLP_Project03.ipynb`."""
 
 from __future__ import annotations
 
@@ -295,7 +292,7 @@ Below we run the Map-Reduce pipeline on a **2,600-token slice** of the document 
         """
 RUN_LIVE_DEMO = False
 
-# Extract a 2,600-token slice from the document (>= 3 chunks at both 600 and 850 tokens)
+# Extract a 2,600-token slice from the document
 slice_text, slice_tokens = counter.truncate(doc_text, 2600)
 print(f"Document slice: {slice_tokens} tokens (full document = {doc_data['doc_tokens']} tokens, num_ctx = {NUM_CTX})")
 
@@ -349,9 +346,9 @@ print(f"Without overflow check : 1 chunk ({broken_single_chunk_tokens} tok > num
     nb["cells"] = cells
     nb["metadata"] = {
         "kernelspec": {
-            "display_name": "Python 3",
+            "display_name": "Python 3.12 (NLP-Project03 .venv)",
             "language": "python",
-            "name": "python3",
+            "name": "nlp-project03",
         },
         "language_info": {
             "name": "python",
@@ -359,7 +356,7 @@ print(f"Without overflow check : 1 chunk ({broken_single_chunk_tokens} tok > num
         },
     }
 
-    ep = ExecutePreprocessor(timeout=180, kernel_name="python3")
+    ep = ExecutePreprocessor(timeout=180, kernel_name="nlp-project03")
     ep.preprocess(nb, {"metadata": {"path": str(PROJECT_ROOT)}})
 
     nbf.write(nb, str(NOTEBOOK_PATH))
